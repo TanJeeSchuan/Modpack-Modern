@@ -92,6 +92,11 @@ function registerTFGDyeRecipes(event) {
 	// Green
 	event.remove({ id: 'minecraft:green_dye' })
 
+	event.shapeless('2x minecraft:green_dye', [
+		'minecraft:yellow_dye',
+		'minecraft:blue_dye'
+	])
+
 	event.recipes.gtceu.extractor('green_dye')
 		.itemInputs('1x #tfc:makes_green_dye')
 		.itemOutputs('2x minecraft:green_dye')
@@ -142,6 +147,11 @@ function registerTFGDyeRecipes(event) {
 
 	// Brown
 	event.remove({ id: 'minecraft:brown_dye' })
+
+	event.shapeless('2x minecraft:brown_dye', [
+		'minecraft:orange_dye',
+		'minecraft:black_dye'
+	])
 
 	event.recipes.gtceu.extractor('brown_dye')
 		.itemInputs('1x #tfc:makes_brown_dye')
